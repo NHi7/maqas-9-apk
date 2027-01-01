@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.6",
+  "versionCode": 7,
+  "versionName": "1.0.7",
   "apkUrl": "https://raw.githubusercontent.com/NHi7/maqas-9-apk/main/maqas-9.apk",
-  "size": 16352862,
-  "sha256": "3824bab607db2d70cb2240b3fe382863dd7b069043fc5d0ab12b5350484fde14",
-  "updatedAt": "2027-01-01T06:02:50.050922+00:00"
+  "size": 16352858,
+  "sha256": "b9c21cd4a33f475b66b9a5281f3e54a333bb88831a80897813b122708f86a80c",
+  "updatedAt": "2027-01-01T06:35:19.405211+00:00"
 }
